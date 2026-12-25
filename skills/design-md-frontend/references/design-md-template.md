@@ -10,7 +10,7 @@
    - 直接盘点现有 `src/index.css` 中的 CSS 变量，将其归纳为语义角色表写入下方 `DESIGN.md` 模板，重点补齐「状态与静默反馈」和「层级减法规则」。
 2. **全新项目想对标一线产品质感**：
    - 参考 Google Stitch 规范 [`google-labs-code/design.md`](https://github.com/google-labs-code/design.md) 或从 [`VoltAgent/awesome-design-md`](https://github.com/VoltAgent/awesome-design-md)（收录 Linear、Vercel、GitHub、Stripe、Notion、Cursor 等设计系统解析）挑选一套风格。
-   - **关键转换动作**：把模板里的具体 `#HEX` 色值迁入 `src/index.css`（同时配齐 `:root` 亮色与 `.dark` 暗色），在 `DESIGN.md` 中**只保留语义角色名与使用规则**。
+   - **关键转换动作**：把模板里的具体 `#HEX` 色值迁入 `src/index.css`（同时配齐 `:root` 亮色与 `.dark` 暗色），在 `DESIGN.md` 中**只保留语义角色名与使用规则**。若不想自己从头调色，可直接复制 [oklch-theme-tokens-cookbook.md](oklch-theme-tokens-cookbook.md) 中校准好的 `oklch` 默认阶梯与 8 套大厂多主题 `src/index.css` 模板。
 3. **从任意参考网站一键提取 Token**：
    - 可使用开源提取器 [`dembrandt/dembrandt`](https://github.com/dembrandt/dembrandt) 抽取目标站点的色板、字号与圆角，再按上述“色值入 CSS、角色入 Markdown”拆分落盘。
 
