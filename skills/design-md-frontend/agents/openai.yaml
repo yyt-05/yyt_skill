@@ -1,0 +1,4 @@
+interface:
+  display_name: "DESIGN.md 原生感前端体系"
+  short_description: "基于 DESIGN.md 语义 Token、静默反馈与工程纪律构建零拼贴感前端 UI"
+  default_prompt: "使用 $design-md-frontend 先核对宿主项目的 DESIGN.md、语义 Token 与相邻原生组件，按原生融合规范与前端工程纪律完成本次界面设计与实现。"
