@@ -36,7 +36,7 @@ description: 基于改良版 DESIGN.md 三件套（CSS 语义 Token 单一真源
 | **`DESIGN.md`（视觉与交互宪法）** | 规定产品气质、**状态与静默反馈规则（置顶）**、文案口径、语义 Token 角色映射表、字号/层级/动效与 Do / Don't。 | 只写角色名（如 `bg-card`、`text-muted-foreground`），不写 `#1A1C1E` 或 `blue-700`。 |
 | **`AGENTS.md` / `CLAUDE.md`（强制钩子）** | 焊死路由指令：**“凡改动前端 UI、文案、样式或交互，动手前必先读取 `DESIGN.md` 与前端架构规范。”** | 光把 `DESIGN.md` 丢在目录里而不挂钩子，Agent 不会稳定读取。 |
 
-需要从零初始化或从现成标杆网站提取这套体系时，阅读 [references/design-md-template.md](references/design-md-template.md)。
+需要从零初始化或从现成标杆网站提取这套体系时，阅读 [references/design-md-template.md](references/design-md-template.md)；需要直接复制经过对比度校准的 `oklch` 表面海拔阶梯与 8 套经典大厂多主题（默认冷石板蓝 / Paper / Linear / GitHub / Vercel / Catppuccin / Tokyo Night / Nord）`src/index.css` 真源文件时，阅读 [references/oklch-theme-tokens-cookbook.md](references/oklch-theme-tokens-cookbook.md)。
 
 ---
 
@@ -82,11 +82,10 @@ description: 基于改良版 DESIGN.md 三件套（CSS 语义 Token 单一真源
 
 ---
 
-## 高颜值复杂组件实战食谱（按需加载）
+## 高颜值复杂组件与配色实战食谱（按需加载）
 
-当需要在 Web 工作台中实现**媲美原生 GitHub PR 的代码改动审阅体验**（包含对话流零按钮轻量改动清单卡、单链目录自动合并文件树、`original + modified` 前后全文不断色语法高亮、`Unified / Split` 切换、`Viewed` 勾选自动折叠，以及点击代码行号写批注直通输入框草稿）时，直接读取并复用：
-
-- [references/github-grade-diff-recipe.md](references/github-grade-diff-recipe.md)
+- **校准级 `oklch` 色彩阶梯与 8 套大厂多主题 `index.css` 底座**：需要配置零阴影即可自然分层的 5 级表面亮度台阶、WCAG 对比度卡点（`--border` 与 `--input` 分离、`--primary` 主按钮与 `--link` 链接色分离）及 8 套开箱即用亮暗主题时，读取 [references/oklch-theme-tokens-cookbook.md](references/oklch-theme-tokens-cookbook.md)。
+- **媲美原生 GitHub PR 的代码改动审阅台**：需要实现对话流零按钮轻量改动清单卡、单链目录自动合并文件树、`original + modified` 前后全文不断色语法高亮、`Unified / Split` 切换、`Viewed` 勾选自动折叠及行号批注回填输入框草稿时，读取 [references/github-grade-diff-recipe.md](references/github-grade-diff-recipe.md)。
 
 ---
 
